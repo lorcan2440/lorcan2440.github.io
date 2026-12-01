@@ -1129,6 +1129,8 @@ Evolutionary pressures favouring land adaptation for these fish included:
 
 The prediction and subsequent discovery of *Tiktaalik* is a powerful demonstration of the predictive power of evolutionary theory, and an example of hypothesis testing by observation, which are the hallmarks of a robust scientific theory.
 
+In the 1990s, Shubin and collaborator Ted Daeschler had already discovered stem-tetrapods in the Devonian layer of a road cut in Pennsylvania, including *Hynerpeton* and *Densignathus*, which were also transitional species between fish and tetrapods. The discovery of *Tiktaalik* was therefore a continuation of this work, filling in the gap between the lobe-finned fish and the earliest tetrapods.
+
 ---
 
 # 7. COMPARATIVE ANATOMY
