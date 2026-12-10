@@ -198,10 +198,13 @@ Sources: ([Gutekunst *et al.*, 2018](https://www.nature.com/articles/s41559-018-
 
 {{< figure src="sea_slug.png" title="The sea slug *Elysia chlorotica*." >}}
 
-Nuclear gene transfer?
-Await Dr Dan's video on this...
+The sea slug *Elysia chlorotica* is a mollusc known to photosynthesise like a plant, by consuming algae (*Vaucheria litorea*) and retaining their chloroplasts (kleptoplasty) in the host cells. The sea slugs are able to live entirely off photosynthesis for up to a year, far longer than the algal nuclei survive.
+
+The genome (nuclear DNA) and transcriptome (RNAs) of the sea slug were both sequenced, and it was found that no photosynthetic genes were found in the genomes of the sea slug germline. The transcriptome was sequenced by filtering to poly-adenylated RNAs, which excludes the chloroplasts' RNAs, leaving only sea slug RNAs. The most likely conclusion is this is a case of **nuclear gene transfer** of non-chromosomal DNA from the algae to the sea slug, transcribed in the sea slug nucleus and translated into photosynthetic proteins, transported back into the chloroplasts.
 
 Other animal clades that commonly use kleptoplasty are order Nudibranchia (soft molluscs) and class Rhabdocoela (flatworms).
+
+Sources: ([Pierce *et al.*, 2012](https://pubmed.ncbi.nlm.nih.gov/22319135/)) and ([Bhattacharia *et al.*, 2013](https://academic.oup.com/mbe/article/30/8/1843/1013309)).
 
 ## Cichlid fish
 
@@ -1367,6 +1370,14 @@ The conclusion is that the lamprey endostyle was obtained secondarily in crown l
 
 Source: ([Takagi *et al.*, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC8973611/))
 
+## Loss of teeth in baleen whales
+
+The genes for enamel (including enamelin (*ENAM*) and enamelysin (*MMP20*)) in baleen whales (suborder *Mysticeti*) have been pseudogenised, a fact predicted in 2007 before their discovery. The disabling was caused by a frame shift and nonsense mutation in *ENAM*, and retroinsertion of a CHR-2 SINE in exon 2 of *MMP20*. During development, baleen whales grow tooth buds in the womb that get reabsorbed before birth, confirming the ancestral state.
+
+Other toothless mammals such as anteaters and pangolins show similar disabling mutations of ancestral enamel genes.
+
+Source: [here](https://www.eurekalert.org/news-releases/636194) (article) and ([Meredith *et al.*, 2010](https://pmc.ncbi.nlm.nih.gov/articles/PMC3049022/)) (paper).
+
 ## Homeotic genes: Hox, ParaHox, Pax, MADS-box
 
 ### Tbxt
@@ -1443,7 +1454,9 @@ In 1956, due to the introduction of the Clean Air Act in Britain, industrial pol
 
 In the 1950s, Kettlewell tested the predation rates of birds on the two types of moths explicitly using a mark-recapture experiment, finding that the dark moths have a 4x survival rate over the light moths in the soot-covered tree environment. Sargent (1960s) criticises Kettlewell as he is unable to replicate the result. Majerus (1998) argued more research is needed to verify the work, with Coyne (1998) and Hooper (2002) similarly expressing skepticism, including doubting that moths rested on tree trunks at all. However, Majerus repeated Kettlewell's experiment over the course of 6 years (2001-2007) and confirmed the intense selection due to predation and verified that the moths did indeed rest on tree trunks ([Cook *et al.*, 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC3391436/)).
 
-In ([van't Hoff *et al.*, 2016](https://www.nature.com/articles/nature17951)), it is shown that the mutation causing the dark form of the moth was the insertion of a large, tandemly repeated, transposable element into the first intron of the gene *cortex*, occurring around the year 1819 and spreading subsequently by genetic drift and natural selection.
+In ([van't Hoff *et al.*, 2016](https://www.nature.com/articles/nature17951)), it is shown that the mutation causing the dark form of the moth was the insertion of a large tandemly repeated transposable element (*carb*-TE) into the first intron of the gene *cortex*, occurring around the year 1819 inand spreading subsequently by genetic drift and natural selection.
+
+In ([Whiteford *et al.*, 2026](https://www.cell.com/current-biology/fulltext/S0960-9822(26)01600-3)), it is shown that in continental European peppered moths, industrial melanism evolved via multiple independent structural variants, including different transposon insertions and deletions, unlike the British form. This shows there can be many genetic origins of the same adaptive trait within a species.
 
 ---
 
