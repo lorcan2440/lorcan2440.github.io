@@ -344,7 +344,6 @@ The porcine ERVs (PERVs) are well-known due to their suspected risk of reactivat
 
 In koalas (species Phascolarctos cinereus), an invasion of ERVs is occurring in the present day, including KoRV and phaCin-β, with thousands of different loci ([Lillie, Pettersson & Jern, 2024](https://www.nature.com/articles/s42003-024-06049-0)).
 
-
 ### Molecular clocks for the LTRs of ERVs
 
 We can also study the similarity of the sequences themselves of ERVs in different species. The molecular clock hypothesis assumes a roughly uniform mutation rate to genetic sequences over time, so more closely evolutionarily related species should have more similar sequence identity in their ERVs.
@@ -602,6 +601,18 @@ The [β-helix](https://en.wikipedia.org/wiki/Beta_helix) motif found in these pr
 In ([Zhuang *et al.*, 2019](https://www.pnas.org/doi/full/10.1073/pnas.1817138116)), it is shown that the antifreeze protein from the northern codfish originated from non-coding DNA, in a process involving frame shift mutations (by 1-nt deletion), duplications and *de novo* gene birth. Comparison to psueodgenes in closely related species is used to support this. This likely evolved in response to the cyclic northern hemisphere glaciation that began in the late Pliocene (about 3 MYA).
 
 Sources: [here](https://pdb101.rcsb.org/motm/120), [here](https://www.youtube.com/watch?v=u85WyeOnOXA) (video) and [here](https://www.youtube.com/watch?v=l2lXiwbRhb0) (video).
+
+## *De novo* gene in rice
+
+In the wild rice plant *Oryza rufipogon*, a non-coding region of DNA became coding by a single G-to-A point mutation forming a start codon, producing a novel protein named GSE9. It is an orphan gene unique to the genus *Oryza*. The GSE9 protein has 27 amino acids, including a single alpha helix and intrinsically disordered regions. Rice grains in varieties with GSE9 are more round grains like the *japonica* variety as opposed to the slender grains in the *indica* variety. Relatively high levels of non-synonymous mutations were observed in the gene, implying positive selection may have occurred.
+
+Source: [Chen *et al.*, 2023](https://www.nature.com/articles/s41467-023-41669-w)
+
+## *De novo* gene in humans
+
+In hominoid evolution, a section of non-coding DNA became a long "non-coding" RNA (lncRNA) named RP3-527G5.1, due to point mutations creating an active transcription factor binding site and removal of stop codons. In humans and chimpanzees uniquely, the locus is transcriptionally active in heart tissue. In humans only, this lncRNA is actually protein-coding, forming a human-specific 36 amino acid microprotein. This peptide is predicted to be disordered, have a beneficial fitness effect in an immortalised cell line (K562), and have extracellular or nuclear localisation. It is known to be significantly downregulated during myocardial ischemia, and is correlated with expression of other relevant genes including FEM1A and PHACTR1 ([Saddic *et al.*, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC5302288/)).
+
+Source: [Vakirlis *et al.*, 2022](https://www.cell.com/cell-reports/fulltext/S2211-1247(22)01696-5#:~:text=A%20novel%20ORF%20exemplifies%20how%20functional%20potential%20can%20become%20rapidly%20fulfilled%20via%20de%20novo%20gene%20birth)
 
 ## Cytochrome c oxidase
 
@@ -1206,11 +1217,15 @@ Some species that are alive today show interesting features that strongly indica
 
 Anatomical constraints in eye evolution: [(Novella, 2008)](https://evolution-outreach.biomedcentral.com/articles/10.1007/s12052-008-0092-1).
 
-## Middle and inner ear in mammals
+## Middle and inner ear in mammals, and jaws in fish
 
 Evolution of the middle and inner ear in Mammaliaformes: [(Luo, Schultz & Ekdale, 2016)](https://www.researchgate.net/publication/311839173_Evolution_of_the_Middle_and_Inner_Ears_of_Mammaliaforms_The_Approach_to_Mammals).
 
-## Fish jaws
+Fish have inner ears with semicircular canals inside their heads, as well as the lateral line nerve system, which some used for electroreception. Electroreceptive ampullary organs and mechanosensory neuromasts in their inner ears in fish both develop from embryonic structures called lateral-line placodes.
+
+Air has a much longer charge relaxation timescale (ratio of dielectric constant to electric conductivity) than water, making the bioelectric potential gradients relied upon by electroreception undetectable. The electroreception functionality was therefore lost in land vertebrates. Air also has a very mismatched acoustic impedance (product of density and speed of sound), limiting wave transmission. An external membrane (tympannum, eardrum) that vibrated in response to airborne sound, mechanically coupled to the existing inner ear, became advantageous.
+
+The mammalian middle ear bones, the malleus, incus and stapes, are derived from the articular bone (lower jaw), quadrate bone (upper jaw) and hyomandibula (jaw support apparatus) respectively in ancestral fish. The malleus and incus already existed in the primary jaw joint. The evolution of a new jaw joint between the dentary and squamosal bones allowed detachment from the jaw.
 
 Evolution and development of the fish jaw skeleton: [(DeLaurier & Gerhart, 2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8299565/pdf/nihms-1025884.pdf).
 
