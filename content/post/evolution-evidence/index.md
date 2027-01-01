@@ -598,7 +598,7 @@ Living in cold environments poses a serious challenge to poikilothermic (not the
 
 The [β-helix](https://en.wikipedia.org/wiki/Beta_helix) motif found in these proteins is common enough in natural secondary structures that it has convergently evolved many times: ice restructing proteins making use of it are known in the winter flounder (*Pseudopleuronectes americanus*), the spruce budworm (*Choristoneura fumiferana*), the mealworm beetle (*Tenebrio molitor*), the snow flea (*Hypogastrura harveyi*), some sea ice-living diatoms (*Fragilariopsis cylindrus*) and even some plants like winter rye (*Secale cereale*). The spruce budworm antifreeze can inhibit freezing as low as -30 °C, below even the metastable supercooling limit of liquid water, but some others only work down to about -5 °C, allowing only marginal additional exploratory capacity in cold environments. These antifreeze proteins have different amino acid composition but all perform the same function. Some protein sequences resemble C-type lectins or sialic acid synthase and have been shown to originate from these by neofunctionalisation ([Bogan *et al.*, 2025](https://academic.oup.com/mbe/advance-article/doi/10.1093/molbev/msaf219/8251091)).
 
-In ([Zhuang *et al.*, 2019](https://www.pnas.org/doi/full/10.1073/pnas.1817138116)), it is shown that the antifreeze protein from the northern codfish originated from non-coding DNA, in a process involving frame shift mutations (by 1-nt deletion), duplications and *de novo* gene birth. Comparison to psueodgenes in closely related species is used to support this. This likely evolved in response to the cyclic northern hemisphere glaciation that began in the late Pliocene (about 3 MYA).
+In ([Zhuang *et al.*, 2019](https://www.pnas.org/doi/full/10.1073/pnas.1817138116)), it is shown that the antifreeze protein from the northern codfish originated from non-coding DNA, in a process involving frame shift mutations (by 1-nt deletion), duplications and *de novo* gene birth. Comparison to pseuodgenes in closely related species is used to support this. This likely evolved in response to the cyclic northern hemisphere glaciation that began in the late Pliocene (about 3 MYA).
 
 Sources: [here](https://pdb101.rcsb.org/motm/120), [here](https://www.youtube.com/watch?v=u85WyeOnOXA) (video) and [here](https://www.youtube.com/watch?v=l2lXiwbRhb0) (video).
 
@@ -1029,13 +1029,13 @@ Most of the world's forests died off in the event, with pollen analysis finding 
 
 ## Radiometric dating and its verification
 
-Radiometric dating 
-
 ### Uniformity of decay rate parameters
 
 The laws of physics are observed to be uniform across space and time, and radioactive decay rates depend only on fundamental physics (gauge theory: nuclear forces and quantum field theory). The mechanisms of decay are sufficiently well understood (e.g. [Gamow theory](https://arxiv.org/pdf/2112.09578) of alpha decay, and [Fermi](https://en.wikipedia.org/wiki/Fermi%27s_interaction) / [Gamow-Teller](https://en.wikipedia.org/wiki/Beta_decay_transition#Gamow%E2%80%93Teller_transition) theories of beta decay) that we can understand (and test) in exactly what conditions would be necessary to perturb decay rates.
 
-Studies such as ([Emery, 1972](https://www.annualreviews.org/content/journals/10.1146/annurev.ns.22.120172.001121)) investigated a wide variety of radioisotopes and stimuli (temperature, pressure, EM fields...) and showed that decay rates are immutable except for extremely minor changes and/or highly unnatural conditions due to well-understood physical mechanisms (e.g. electron capture cannot occur for fully ionised atoms since there are no electrons to capture). ([Pommé *et al.*, 2018](https://www.sciencedirect.com/science/article/pii/S0969804317303822)) and ([Kossert & Nähle, 2014](https://www.sciencedirect.com/science/article/abs/pii/S0927650514000139)) also found no dependence on decay rates by neutrino flux or solar output. Without any evidence for the catastrophic conditions necessary to perturb decay rates, we can be confident that decay rates have remained constant over geologic time, enabling reliable radiometric dating.
+Studies such as ([Emery, 1972](https://www.annualreviews.org/content/journals/10.1146/annurev.ns.22.120172.001121)) investigated a wide variety of radioisotopes and stimuli (temperature, pressure, EM fields...) and showed that decay rates are immutable except for extremely minor changes and/or highly unnatural conditions due to well-understood physical mechanisms. In fully ionised atoms (i.e. bare nuclei), electron capture decay modes are blocked, while β⁻/β⁺ decays with very small values comparable to electron shell energies are accelerated: for example, in rhenium-187, which has an extremely low β⁻ decay energy (Q = 2.5 keV), while the 1s shell of its daughter nuclide (osmium-187) is at -73.8 keV, so the emitted electron just settles into the vacant 1s shell, accelerating the half-life (due to Fermi's Golden Rule) from billions of years to just tens of years! This is relevant in the interiors of high-mass stars and must be corrected for in the $ ^{187}$Re-$ ^{187}$Os cosmochronometer dating the Milky Way galaxy, but is not relevant to the conditions on Earth, and indeed Re-Os dating is used on Earth with agreement to other isotopes like U-Pb and Ar-Ar with no such rate correction required (source: [here](https://www.research-collection.ethz.ch/server/api/core/bitstreams/8234f8df-82c8-4683-9d32-d6657184d9df/content)).
+
+([Pommé *et al.*, 2018](https://www.sciencedirect.com/science/article/pii/S0969804317303822)) and ([Kossert & Nähle, 2014](https://www.sciencedirect.com/science/article/abs/pii/S0927650514000139)) also found no dependence on decay rates by neutrino flux or solar output. Without any evidence for the catastrophic conditions necessary to perturb decay rates, we can be confident that decay rates have remained constant over geologic time, enabling reliable radiometric dating.
 
 ### Radiometric Dating with Uranium series
 
@@ -1729,6 +1729,10 @@ Evolutionary algorithms applied to various engineering problems include:
 Artificial selection is essentially to natural selection but with humans deciding what is 'most fit', widely used in agriculture and animal husbandry. We can guide the evolutionary process towards exhibiting desired traits using selective breeding.
 
 Artificial selection has a tendency to evolve animals into phenotypic extremes that would not be good strategies in nature, due to the difference in selection objectives. This is the case for many dog breeds, horses and cattle. Artificial selection is a type of 'truncation selection' since it acts on 'finished' phenotypes (e.g. milk output), and is therefore not equivalent to natural selection, which acts on all life stages from zygote selection to post-reproduction (in the case of helping the young).
+
+### Rice
+
+Rice domestication alleles include *sh4* (reduces seed shattering), *PROG1* (upright cultivars, encodes a zinc-finger transcription factor), *Rc* (red pericarp), *GSE9* (rounder grains) and *Bh4* (black hull), all of which appeared as rare natural mutations in wild rice before human agriculture. The *Wx* (stickiness) mutation occurred after domestication began.
 
 ### Fruits and Vegetables
 
